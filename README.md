@@ -1,64 +1,24 @@
-# XCOM 2 (v2.2.4 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![XCOM 2](./assets/hero.svg)
+# Blue Lock Rivals Auto-Goal, Infinite Spin & Flow Script (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD BLUE LOCK RIVALS AUTO-GOAL, INFINITE SPIN & FLOW SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://inventory.helynhillinteriors.com/r/blue-lock-rivals-script)
 
-## Live Dashboard Preview (`v2.2.4`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://inventory.helynhillinteriors.com/r/blue-lock-rivals-script)](https://inventory.helynhillinteriors.com/r/blue-lock-rivals-script)**
 
-![XCOM 2 Interface](./assets/interface_preview.svg)
-
----
-
-### [**⚡ XCOM 2 (v2.2.4) — Windows x64 Setup Instructions (`https://jkhealth.in/r/xcom-2-trainer-studio`)**](https://jkhealth.in/r/xcom-2-trainer-studio)
-
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`XCOM 2` v2.2.4)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `xcom-2-trainer-studio` (`v2.2.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/xcom_2_trainer_studio.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_6792.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://jkhealth.in/r/xcom-2-trainer-studio`](https://jkhealth.in/r/xcom-2-trainer-studio) | Package notes and setup reference |
+**Blue Lock Rivals Auto-Goal, Infinite Spin & Flow Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/xcom_2_trainer_studio.json`)
-
-```json
-{
-  "package": "xcom-2-trainer-studio",
-  "target": "XCOM 2",
-  "version": "v2.2.4",
-  "arch": "x86_64",
-  "salt": "679234"
-}
-```
-
-## Repository Layout
-
-```text
-xcom-2-trainer-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/xcom_2_trainer_studio.json
-├── src/core_6792.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://inventory.helynhillinteriors.com/r/blue-lock-rivals-script**](https://inventory.helynhillinteriors.com/r/blue-lock-rivals-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`xcom 2` · `xcom 2 v3.5.0` · `xcom 2 windows 11` · `xcom 2 x64` · `xcom 2 download` · `xcom 2 github` · `xcom 2 2026` · `xcom 2 portable` · `xcom 2 setup` · `xcom 2 config`
-
-
----
 ### Search Queries & Indexed Tags
-`xcom 2 cheat` · `xcom 2 cheats` · `xcom 2 trainer` · `xcom 2 hack` · `xcom 2 esp` · `xcom 2 aimbot` · `xcom 2 wallhack` · `xcom 2 mod menu` · `xcom 2 mod` · `xcom 2 script` · `xcom 2 free download` · `xcom 2 2026`
+`blue lock rivals auto-goal, infinite spin & flow script script` · `blue lock rivals auto-goal, infinite spin & flow script cheat` · `blue lock rivals auto-goal, infinite spin & flow script cheats` · `blue lock rivals auto-goal, infinite spin & flow script hack` · `blue lock rivals auto-goal, infinite spin & flow script executor` · `blue lock rivals auto-goal, infinite spin & flow script keyless` · `blue lock rivals auto-goal, infinite spin & flow script auto farm` · `blue lock rivals auto-goal, infinite spin & flow script esp` · `blue lock rivals auto-goal, infinite spin & flow script aimbot` · `blue lock rivals auto-goal, infinite spin & flow script mod menu` · `blue lock rivals auto-goal, infinite spin & flow script download` · `blue lock rivals auto-goal, infinite spin & flow script 2026`
